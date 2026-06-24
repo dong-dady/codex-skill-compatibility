@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Skill Compatibility"
+  short_description: "Translate external skill terms into Codex equivalents"
+  default_prompt: "Audit installed skills for non-Codex tool terms and recommend compact AGENTS compatibility mappings."
